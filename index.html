@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zoo Escape</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <div class="title-scroll-container">
+      <h1 class="game-title">Zoo Escape</h1>   
+    <div class="game-layout">
+      <div class="game-sidebar">
+        <div class="sidebar-section">
+          <h2>CHOOSE YOUR ANIMAL</h2>
+          <div class="animal-options">
+            <img src="zebra.png" alt="Zebra" class="animal-option selected" data-animal="zebra">
+            <img src="lion.png" alt="Lion" class="animal-option" data-animal="lion">
+            <img src="elephant.png" alt="Elephant" class="animal-option" data-animal="elephant">
+            <img src="animal.png" alt="monkey" class="animal-option" data-animal="monkey">
+          </div>
+        </div>
+        
+        <div class="sidebar-section game-stats">
+          <div>TIME LEFT: <span id="time-left">120</span>s</div>
+          <div>ENERGY: <span id="energy-left">100</span>%</div>
+        </div>
+        
+        <div class="sidebar-section">
+          <h2>HOW TO PLAY:</h2>
+          <p>USE ARROW KEYS TO MOVE AND FIND THE EXIT WITHOUT BEING CAUGHT!</p>
+          <p>⚠️ WATCH OUT FOR HIDDEN OBSTACLES AND ZOOKEEPERS!</p>
+          <button id="start-game">START GAME</button>
+        </div>
+      </div>
+      
+      <div class="game-board">
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+      </div>
+    </div>
+  </div>
+  
+  <div id="message-box" class="hidden">
+    <h2 id="message-title">Game Over!</h2>
+    <p id="message-text">You've been caught by a zookeeper!</p>
+    <button id="restart-button">TRY AGAIN</button>
+  </div>
+
+  <div class="animal-options">
+  <img src="zebra.png" alt="Zebra" class="animal-option selected" data-animal="zebra">
+  <img src="lion.png" alt="Lion" class="animal-option" data-animal="lion">
+  <img src="elephant.png" alt="Elephant" class="animal-option" data-animal="elephant">
+  <img src="animal.png" alt="Monkey" class="animal-option" data-animal="monkey">
+</div>
+  
+  <audio id="bg-music" src="Upbeat Jungle Music For Media  Cheerful Tribal Theme - Pinegroove Production Music.mp3" loop></audio>
+  <audio id="elephant-sound" src="ELEPHANT - Sound Effect - SFX - Sound Effects For Content Creators.mp3"></audio>
+  <audio id="lion-sound" src="Lion - Sound Effect  ProSounds - ProSounds.mp3"></audio>
+  <audio id="monkey-sound" src="Monkey Noises SFX - AstroPug.mp3"></audio>
+  
+  <!-- Game Event Sound Effects -->
+  <audio id="game-over-sound" src="SUPER MARIO - game over - sound effect - Super Mario Broz..mp3"></audio>
+  <audio id="footsteps-sound" src="Sound Effects - Footsteps - Effecism.mp3"></audio>
+  
+  <script src="game.js"></script>
+</body>
+</html>
